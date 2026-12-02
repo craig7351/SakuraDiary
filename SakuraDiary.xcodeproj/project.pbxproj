@@ -1,0 +1,204 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+B00000000000000000000001 = {isa = PBXNativeTarget; name = SakuraDiaryUITests; productName = SakuraDiaryUITests; productType = "com.apple.product-type.bundle.ui-testing"; productReference = B00000000000000000000002; buildConfigurationList = B00000000000000000000005; dependencies = (B0000000000000000000000C); buildPhases = (B00000000000000000000004, B00000000000000000000008);};
+B00000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SakuraDiaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+F20000000000000000000007 = {isa = PBXBuildFile; fileRef = F20000000000000000000003;};
+F20000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SakuraDiaryUITests/WeightLogTests.swift; sourceTree = "<group>";};
+B00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SakuraDiaryUITests/FoodAnalysisTests.swift; sourceTree = "<group>";};
+B00000000000000000000004 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000007, F20000000000000000000007); runOnlyForDeploymentPostprocessing = 0;};
+B00000000000000000000005 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000006); defaultConfigurationName = Debug;};
+B00000000000000000000006 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {DEVELOPMENT_TEAM = ""; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = tw.book.sakuradiary.b7d42e91.uitests; PRODUCT_NAME = SakuraDiaryUITests; SWIFT_VERSION = 5.0; TEST_TARGET_NAME = SakuraDiary; TARGETED_DEVICE_FAMILY = 1;};};
+B00000000000000000000007 = {isa = PBXBuildFile; fileRef = B00000000000000000000003;};
+B00000000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000009); runOnlyForDeploymentPostprocessing = 0;};
+B00000000000000000000009 = {isa = PBXBuildFile; fileRef = B0000000000000000000000A;};
+B0000000000000000000000A = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = SakuraDiaryUITests/Pizza.jpg; sourceTree = "<group>";};
+B0000000000000000000000B = {isa = PBXContainerItemProxy; containerPortal = 100000000000000000000001; proxyType = 1; remoteGlobalIDString = 100000000000000000000004; remoteInfo = SakuraDiary;};
+B0000000000000000000000C = {isa = PBXTargetDependency; target = 100000000000000000000004; targetProxy = B0000000000000000000000B;};
+
+/* Begin PBXBuildFile section */
+		10000000000000000000000C /* SakuraDiary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000005 /* SakuraDiary.swift */; };
+		C00000000000000000000002 /* MobileNetV2Int8LUT.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* MobileNetV2Int8LUT.mlmodel */; };
+		D00000000000000000000002 /* Vendor/CWebP.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000001 /* Vendor/CWebP.xcframework */; };
+		D00000000000000000000005 /* MealPhotos.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000004 /* MealPhotos.swift */; };
+		F10000000000000000000005 /* WeightLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* WeightLog.swift */; };
+		E00000000000000000000002 /* SakuraArt.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000001 /* SakuraArt.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		100000000000000000000005 /* SakuraDiary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SakuraDiary.swift; sourceTree = "<group>"; };
+		100000000000000000000006 /* SakuraDiary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = SakuraDiary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000001 /* MobileNetV2Int8LUT.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MobileNetV2Int8LUT.mlmodel; sourceTree = "<group>"; };
+		D00000000000000000000001 /* Vendor/CWebP.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Vendor/CWebP.xcframework; sourceTree = "<group>"; };
+		D00000000000000000000004 /* MealPhotos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPhotos.swift; sourceTree = "<group>"; };
+		F10000000000000000000004 /* WeightLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightLog.swift; sourceTree = "<group>"; };
+		E00000000000000000000001 /* SakuraArt.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SakuraArt.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000000000000000000002 /* Vendor/CWebP.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+                B00000000000000000000003,
+                F20000000000000000000003,
+                B0000000000000000000000A,
+				C00000000000000000000001 /* MobileNetV2Int8LUT.mlmodel */,
+				E00000000000000000000001 /* SakuraArt.xcassets */,
+				D00000000000000000000004 /* MealPhotos.swift */,
+				F10000000000000000000004 /* WeightLog.swift */,
+				D00000000000000000000001 /* Vendor/CWebP.xcframework */,
+				100000000000000000000005 /* SakuraDiary.swift */,
+				100000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000002,
+                100000000000000000000006 /* SakuraDiary.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000004 /* SakuraDiary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000009 /* Build configuration list for PBXNativeTarget "SakuraDiary" */;
+			buildPhases = (
+				100000000000000000000007 /* Sources */,
+				E00000000000000000000003 /* Resources */,
+				D00000000000000000000003 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SakuraDiary;
+			productName = SakuraDiary;
+			productReference = 100000000000000000000006 /* SakuraDiary.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 100000000000000000000008 /* Build configuration list for PBXProject "SakuraDiary" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = 100000000000000000000002;
+			productRefGroup = 100000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+                B00000000000000000000001,
+				100000000000000000000004 /* SakuraDiary */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E00000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E00000000000000000000002 /* SakuraArt.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D00000000000000000000005 /* MealPhotos.swift in Sources */,
+				F10000000000000000000005 /* WeightLog.swift in Sources */,
+				10000000000000000000000C /* SakuraDiary.swift in Sources */,
+				C00000000000000000000002 /* MobileNetV2Int8LUT.mlmodel in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		10000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "櫻日食記";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍攝食物與營養標示以估算熱量";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				OTHER_SWIFT_FLAGS = "-enable-bare-slash-regex";
+				PRODUCT_BUNDLE_IDENTIFIER = tw.book.sakuradiary.b7d42e91;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000000000000000000008 /* Build configuration list for PBXProject "SakuraDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10000000000000000000000A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		100000000000000000000009 /* Build configuration list for PBXNativeTarget "SakuraDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10000000000000000000000B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 100000000000000000000001 /* Project object */;
+}
