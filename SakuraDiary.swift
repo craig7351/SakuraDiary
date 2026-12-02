@@ -863,6 +863,11 @@ struct ProfileView: View {
                             Divider()
                             contactLink("Facebook · Book Ai", icon: "person.crop.circle", url: "https://www.facebook.com/people/Book-Ai/61584339789020/")
                         }.padding(15).sakuraCard(18)
+                        VStack(alignment: .leading, spacing: 0) {
+                            contactLink("支援頁", icon: "questionmark.circle", url: "https://craig7351.github.io/SakuraDiary/")
+                            Divider()
+                            contactLink("隱私權政策", icon: "hand.raised", url: "https://craig7351.github.io/SakuraDiary/privacy/")
+                        }.padding(15).sakuraCard(18)
                     }
                 }.padding(22).frame(maxWidth: 560).frame(maxWidth: .infinity)
             }
